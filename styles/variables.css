@@ -1,0 +1,30 @@
+:root {
+    --font-heading: 'Wanafi', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    --espresso: #3B2923;
+    --coffee: #654535;
+    --caramel: #C58B52;
+    --sage: #89947A;
+
+    --background: #F7F2E9;
+    --surface: #FFFCF7;
+    --text: #3B2923;
+    --text-muted: #89776B;
+    --border: #E8DED1;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+
+        --background: #211A17;
+        --surface: #302520;
+        --text: #F7F2E9;
+        --text-muted: #C0ADA0;
+        --border: #493930;
+
+        --espresso: #F7F2E9;
+        --coffee: #C58B52;
+    }
+}
