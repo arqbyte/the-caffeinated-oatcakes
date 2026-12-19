@@ -4,24 +4,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/png" href="/public/images/icons/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/public/images/icons/favicon.svg" />
-    <link rel="shortcut icon" href="/public/images/icons/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/public/images/icons/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="Oatcake" />
+
+    <link rel="icon" type="image/png" href="/public/images/icons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/public/images/icons/favicon.svg">
+    <link rel="shortcut icon" href="/public/images/icons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/public/images/icons/apple-touch-icon.png">
+
+    <meta name="apple-mobile-web-app-title" content="Oatcake">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F2E9">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#211A17">
-    <link rel="manifest" href="/site.webmanifest" />
+
+    <link rel="manifest" href="/site.webmanifest">
     <link rel="stylesheet" href="/styles/main.css">
+
     <title>The Caffeinated Oatcakes</title>
+
     <meta name="description"
-        content="At The Caffeinated Oatcakes order customised drinks, Staffordshire oatcakes, and sweet treats across our Stoke-on-Trent shops.">
+        content="At The Caffeinated Oatcake, order customised drinks, Staffordshire oatcakes and sweet treats across our Stoke-on-Trent shops.">
+
 </head>
 
 <body>
-    <p>Hello World</p>
-    <button id="install-button" hidden>Install Button</button>
+
+    <header>
+        <h1>The Caffeinated Oatcake</h1>
+        <button id="install-button" type="button" hidden>
+            Install App
+        </button>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li>
+                <a href="/index.html" aria-current="page">
+                    <!-- Home icon -->
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M3 11.9896V14.5C3 17.7998 3 19.4497 4.02513 20.4749C5.05025 21.5 6.70017 21.5 10 21.5H14C17.2998 21.5 18.9497 21.5 19.9749 20.4749C21 19.4497 21 17.7998 21 14.5V11.9896C21 10.3083 21 9.46773 20.6441 8.74005C20.2882 8.01237 19.6247 7.49628 18.2976 6.46411L16.2976 4.90855C14.2331 3.30285 13.2009 2.5 12 2.5C10.7991 2.5 9.76689 3.30285 7.70242 4.90855L5.70241 6.46411C4.37533 7.49628 3.71179 8.01237 3.3559 8.74005C3 9.46773 3 10.3083 3 11.9896Z" />
+                    </svg>
+                    <span>Home</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/menu.html">
+                    <!-- Menu icon -->
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5Z" />
+                        <path d="M7 8H17" />
+                        <path d="M7 12H17" />
+                        <path d="M7 16H17" />
+                    </svg>
+                    <span>Menu</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/locations.html">
+                    <!-- Location icon -->
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M14.5 9C14.5 10.3807 13.3807 11.5 12 11.5C10.6193 11.5 9.5 10.3807 9.5 9C9.5 7.61929 10.6193 6.5 12 6.5C13.3807 6.5 14.5 7.61929 14.5 9Z" />
+                        <path
+                            d="M18.2222 17C19.6167 18.9885 20.2838 20.0475 19.8865 20.8999C19.8466 20.9854 19.7999 21.0679 19.7469 21.1467C19.1724 22 17.6875 22 14.7178 22H9.28223C6.31251 22 4.82765 22 4.25311 21.1467C4.20005 21.0679 4.15339 20.9854 4.11355 20.8999C3.71619 20.0475 4.38326 18.9885 5.77778 17" />
+                        <path
+                            d="M13.2574 17.4936C12.9201 17.8184 12.4693 18 12.0002 18C11.531 18 11.0802 17.8184 10.7429 17.4936C7.6543 14.5008 3.51519 11.1575 5.53371 6.30373C6.6251 3.67932 9.24494 2 12.0002 2C14.7554 2 17.3752 3.67933 18.4666 6.30373C20.4826 11.1514 16.3536 14.5111 13.2574 17.4936Z" />
+                    </svg>
+                    <span>Locations</span>
+                </a>
+            </li>
+
+            <li>
+                <a href="/basket.html">
+                    <!-- Basket icon -->
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M8 7H16C17.8856 7 18.8284 7 19.4142 7.58579C20 8.17157 20 9.11438 20 11V15C20 18.2998 20 19.9497 18.9749 20.9749C17.9497 22 16.2998 22 13 22H11C7.70017 22 6.05025 22 5.02513 20.9749C4 19.9497 4 18.2998 4 15V11C4 9.11438 4 8.17157 4.58579 7.58579C5.17157 7 6.11438 7 8 7Z" />
+                        <path d="M16 9.5C16 5.63401 14.2091 2 12 2C9.79086 2 8 5.63401 8 9.5" />
+                    </svg>
+                    <span>Basket</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="container">
+            <div class="cta">
+                <h2>
+                    Fresh Staffordshire oatcakes, handcrafted coffees,
+                    and sweet treats across Stoke-on-Trent.
+                </h2>
+
+                <div class="cta-actions">
+                    <a href="/menu.html" class="primary">
+                        Explore Menu
+                    </a>
+
+                    <a href="/locations.html" class="secondary">
+                        Find Your Nearest Shop
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <script src="/scripts/app.js" defer></script>
+
 </body>
 
 </html>
