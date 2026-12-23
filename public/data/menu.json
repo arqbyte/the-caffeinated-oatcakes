@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Flat white",
+    "description": "Smooth espresso topped with velvety steamed milk.",
+    "price": 3.2,
+    "category": "coffee",
+    "options": {
+      "milks": ["Whole", "Semi-skimmed", "Oat", "Soy", "Almond"],
+      "syrups": ["None", "Vanilla", "Caramel", "Hazelnut"]
+    }
+  },
+  {
+    "name": "Latte",
+    "description": "Espresso with plenty of steamed milk and a light foam.",
+    "price": 3.4,
+    "category": "coffee",
+    "options": {
+      "sizes": ["Small", "Medium", "Large"],
+      "milks": ["Whole", "Semi-skimmed", "Oat", "Soy", "Almond"],
+      "syrups": ["None", "Vanilla", "Caramel", "Hazelnut"]
+    }
+  },
+  {
+    "name": "Iced latte",
+    "description": "Chilled espresso and cold milk poured over ice.",
+    "price": 3.6,
+    "category": "coffee",
+    "options": {
+      "sizes": ["Small", "Medium", "Large"],
+      "milks": ["Whole", "Semi-skimmed", "Oat", "Soy", "Almond"],
+      "syrups": ["None", "Vanilla", "Caramel", "Hazelnut"]
+    }
+  },
+  {
+    "name": "Bacon and cheese",
+    "description": "A warm oatcake filled with crispy bacon and melted cheese.",
+    "price": 4.5,
+    "category": "oatcakes",
+    "options": {
+      "toppings": ["Egg", "Tomato", "Mushroom", "Brown sauce", "Ketchup"]
+    }
+  },
+  {
+    "name": "Cheese and mushroom",
+    "description": "A warm oatcake filled with melted cheese and sautéed mushrooms.",
+    "price": 4.2,
+    "category": "oatcakes",
+    "options": {
+      "toppings": ["Egg", "Tomato", "Bacon", "Brown sauce", "Ketchup"]
+    }
+  },
+  {
+    "name": "Chocolate brownie",
+    "description": "A rich, fudgy chocolate brownie.",
+    "price": 2.5,
+    "category": "desserts",
+    "options": {}
+  },
+  {
+    "name": "Flapjack",
+    "description": "A chewy, buttery oat flapjack.",
+    "price": 2.2,
+    "category": "desserts",
+    "options": {}
+  }
+]

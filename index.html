@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-title" content="Oatcake">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F2E9">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#211A17">
+
+    <link rel="icon" type="image/png" href="/public/images/icons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/public/images/icons/favicon.svg">
+    <link rel="shortcut icon" href="/public/images/icons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/public/images/icons/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="/styles/fonts.css">
+    <link rel="stylesheet" href="/styles/variables.css">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <title>The Caffeinated Oatcake</title>
+    <meta name="description"
+        content="At The Caffeinated Oatcake, order customised drinks, Staffordshire oatcakes and sweet treats across our Stoke-on-Trent shops.">
+</head>
+
+<body>
+    <header>
+        <p>The Caffeinated Oatcake</p>
+        <button id="install-button" hidden>Install App</button>
+    </header>
+    <!--The navbar was debugged using claude becuase the icon and span were not stacked on top of each other. Prompt: why is the SVG and Span elemements not sitting on top of each other?.-->
+    <nav>
+        <ul>
+            <li>
+                <a aria-current="page" href="/">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M3 11.9896V14.5C3 17.7998 3 19.4497 4.02513 20.4749C5.05025 21.5 6.70017 21.5 10 21.5H14C17.2998 21.5 18.9497 21.5 19.9749 20.4749C21 19.4497 21 17.7998 21 14.5V11.9896C21 10.3083 21 9.46773 20.6441 8.74005C20.2882 8.01237 19.6247 7.49628 18.2976 6.46411L16.2976 4.90855C14.2331 3.30285 13.2009 2.5 12 2.5C10.7991 2.5 9.76689 3.30285 7.70242 4.90855L5.70241 6.46411C4.37533 7.49628 3.71179 8.01237 3.3559 8.74005C3 9.46773 3 10.3083 3 11.9896Z" />
+                    </svg>
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="/menu.html">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path
+                            d="M12 21.5C7.52166 21.5 5.28249 21.5 3.89124 20.1088C2.5 18.7175 2.5 16.4783 2.5 12C2.5 7.52166 2.5 5.28249 3.89124 3.89124C5.28249 2.5 7.52166 2.5 12 2.5C16.4783 2.5 18.7175 2.5 20.1088 3.89124C21.5 5.28249 21.5 7.52166 21.5 12C21.5 16.4783 21.5 18.7175 20.1088 20.1088C18.7175 21.5 16.4783 21.5 12 21.5Z" />
+                        <path d="M7 8H17" />
+                        <path d="M7 12H17" />
+                        <path d="M7 16H17" />
+                    </svg>
+                    <span>Menu</span>
+                </a>
+            </li>
+            <li>
+                <a href="/shops.html">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M7.99609 3.34375C7.99609 9.09164 7.99609 12.3143 7.99609 18.0621M14.9961 20.0923V5.88141">
+                        </path>
+                        <path
+                            d="M1.99609 15.8671V8.39062C1.99609 7.16968 1.99609 6.55922 2.29479 6.06863C2.59349 5.57805 3.13141 5.30504 4.20724 4.75902L4.67742 4.52039C6.30984 3.69189 7.12605 3.27764 8.00812 3.25133C8.89019 3.22502 9.72895 3.5899 11.4065 4.31967L13.4204 5.19579C14.1972 5.5337 14.5856 5.70266 14.9961 5.70266C15.4066 5.70266 15.795 5.5337 16.5718 5.19579L17.8143 4.65524C19.7032 3.83355 20.6476 3.42271 21.3218 3.87401C21.9961 4.32531 21.9961 5.36828 21.9961 7.4542V15.3847C21.9961 16.6832 21.9961 17.3324 21.6658 17.8409C21.3355 18.3494 20.7476 18.6051 19.5718 19.1166L18.1474 19.7362C16.5939 20.4121 15.8171 20.75 14.9961 20.75C14.1751 20.75 13.3983 20.4121 11.8447 19.7362L9.39393 18.6701C8.70287 18.3695 8.35734 18.2191 7.99029 18.2036C7.62324 18.1881 7.2666 18.3088 6.55334 18.5501L5.94478 18.7561C4.14291 19.3657 3.24196 19.6706 2.61903 19.2148C1.99609 18.7591 1.99609 17.7951 1.99609 15.8671Z">
+                        </path>
+                    </svg>
+                    <span>Shops</span>
+                </a>
+            </li>
+            <li>
+                <a href="/about.html">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
+                        height="24" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="11.9999" r="10"></circle>
+                        <path d="M12 15.9999L12 11.9999"></path>
+                        <path
+                            d="M11.875 8.24994L12 8.24994M11.75 8.24994C11.75 8.11187 11.8619 7.99994 12 7.99994C12.1381 7.99994 12.25 8.11187 12.25 8.24994C12.25 8.38801 12.1381 8.49994 12 8.49994C11.8619 8.49994 11.75 8.38801 11.75 8.24994Z">
+                        </path>
+                    </svg>
+                    <span>About</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="hero">
+            <div>
+                <h1>A little Stoke on every oatcake</h1>
+                <p>Browse our customisable drinks, Staffordshire oatcakes and sweet treats, then find your nearest shop
+                    in Stoke-on-Trent.</p>
+                <a href="/menu.html" class="button">See the menu</a>
+            </div>
+            <picture>
+                <source srcset="/public/images/hero/hero.webp" media="(min-width: 768px)" width="1248" height="832">
+                <img src="/public/images/hero/hero-square.webp" width="832" height="832"
+                    alt="Freshly cooked oatcake with eggs and bacon along side two coffees">
+            </picture>
+        </section>
+
+        <section class="featured">
+            <h2>What we have</h2>
+            <p>We have a wide range of selections for coffee, oatcakes and desserts, have a look at them and come to one
+                our locations get the one that calls your name.</p>
+            <div class="cards">
+                <article class="card">
+                    <div class="card-content">
+                        <img src="/public/images/highlights/featured-coffee.webp" srcset="
+                        /public/images/highlights/featured-coffee-400x400.webp 400w,
+                        /public/images/highlights/featured-coffee-800x800.webp 800w,
+                        /public/images/highlights/featured-coffee.webp 1024w
+                    " sizes="(max-width: 600px) 100vw, 33vw" alt="A freshly made coffee">
+                        <h3>Hot &amp; Cold Coffee</h3>
+                        <p>From a proper flat white to something iced and bright. Pick your milk, size and syrup.</p>
+                        <a href="/menu.html#coffee" class="button">Grab a drink</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <img src="/public/images/highlights/featured-oatcakes-800x800.webp" srcset="
+                        /public/images/highlights/featured-oatcakes-400x400.webp 400w,
+                        /public/images/highlights/featured-oatcakes-800x800.webp 800w,
+                        /public/images/highlights/featured-oatcakes.webp 1024w
+                    " sizes="(max-width: 600px) 100vw, 33vw" alt="A freshly made Staffordshire oatcake">
+                        <h3>Taste of Staffs</h3>
+                        <p>Soft, warm Staffordshire oatcakes, made to order and filled just how you like them.</p>
+                        <a href="/menu.html#oatcakes" class="button">See our oatcakes</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-content">
+                        <img src="/public/images/highlights/featured-treats-800x800.webp" srcset="
+                        /public/images/highlights/featured-treats-400x400.webp 400w,
+                        /public/images/highlights/featured-treats-800x800.webp 800w,
+                        /public/images/highlights/featured-treats.webp 1024w
+                    " sizes="(max-width: 600px) 100vw, 33vw" alt="A freshly made sweet treat">
+                        <h3>Little Treats</h3>
+                        <p>The sweet something to go with it. Fresh bakes and feel-good favourites, all day.</p>
+                        <a href="/menu.html#desserts" class="button">Sweet Treat?</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>
+            The Caffeinated Oatcake
+        </p>
+        <p>Grab Cofeee, Oatcakes and sweet treats from our three stores in Stoke-on-Trent</p>
+    </footer>
+    <script src="/scripts/app.js" defer></script>
+    <script src="/scripts/shops.js" defer></script>
+</body>
+
+</html>

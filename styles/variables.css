@@ -1,0 +1,24 @@
+:root {
+    --font-heading: 'Syne', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    --background: #F7F2E9;
+    --surface: #FFFCF7;
+    --text: #3B2923;
+    --text-muted: #705E53;
+    --accent: #654535;
+    --on-accent: #FFFFFF;
+    --border: #E8DED1;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #211A17;
+        --surface: #302520;
+        --text: #F7F2E9;
+        --text-muted: #C0ADA0;
+        --accent: #C58B52;
+        --on-accent: #211A17;
+        --border: #493930;
+    }
+}
