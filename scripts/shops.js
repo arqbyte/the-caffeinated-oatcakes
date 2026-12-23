@@ -13,7 +13,7 @@ function haversineMiles(lat1, lon1, lat2, lon2) {
 }
 
 async function getLocations() {
-    const res = await fetch('/public/data/locations.json');
+    const res = await fetch('./public/data/locations.json');
 
     if (!res.ok) {
         throw new Error(`HTTP ${res.status}`);

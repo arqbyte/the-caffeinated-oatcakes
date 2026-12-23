@@ -5,7 +5,7 @@ const template = document.getElementById("item-template");
 
 async function loadMenu() {
   try {
-    const res = await fetch("/public/data/menu.json");
+    const res = await fetch("./public/data/menu.json");
     if (!res.ok) throw new Error("HTTP " + res.status);
     const items = await res.json();
 
