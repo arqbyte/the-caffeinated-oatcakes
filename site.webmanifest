@@ -29,15 +29,15 @@
   "description": "At The Caffeinated Oatcakes order customised drinks, Staffordshire oatcakes, and sweet treats across our Stoke-on-Trent shops.",
   "screenshots": [
     {
-      "src": "public/images/screenshots/screenshot1.png",
+      "src": "public/images/screenshots/screenshot2.png",
       "type": "image/png",
-      "sizes": "500x609",
+      "sizes": "1386x754",
       "form_factor": "narrow"
     },
     {
-      "src": "public/images/screenshots/screenshot2.png",
+      "src": "public/images/screenshots/screenshot1.png",
       "type": "image/png",
-      "sizes": "1280x800",
+      "sizes": "1666x3050",
       "form_factor": "wide"
     }
   ]
