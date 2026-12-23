@@ -3,19 +3,19 @@
   "short_name": "Oatcake",
   "icons": [
     {
-      "src": "public/images/icons/web-app-manifest-192x192.png",
+      "src": "./public/images/icons/web-app-manifest-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "public/images/icons/web-app-manifest-512x512.png",
+      "src": "./public/images/icons/web-app-manifest-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "public/images/icons/maskable_icon_x192.png",
+      "src": "./public/images/icons/maskable_icon_x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
@@ -25,17 +25,17 @@
   "background_color": "#F7F2E9",
   "display": "standalone",
   "id": "index.html",
-  "start_url": "/",
+  "start_url": "./",
   "description": "At The Caffeinated Oatcakes order customised drinks, Staffordshire oatcakes, and sweet treats across our Stoke-on-Trent shops.",
   "screenshots": [
     {
-      "src": "public/images/screenshots/screenshot2.png",
+      "src": "./public/images/screenshots/screenshot2.png",
       "type": "image/png",
       "sizes": "1386x754",
       "form_factor": "narrow"
     },
     {
-      "src": "public/images/screenshots/screenshot1.png",
+      "src": "./public/images/screenshots/screenshot1.png",
       "type": "image/png",
       "sizes": "1666x3050",
       "form_factor": "wide"
